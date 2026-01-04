@@ -1,2 +1,178 @@
 {"ts":"2026-01-03T00:52:34Z","source":"gt","type":"session_start","actor":"mayor","payload":{"actor_pid":"mayor-533363","cwd":"/home/justin/gt","role":"mayor","session_id":"mayor-533363"},"visibility":"feed"}
 {"ts":"2026-01-03T00:53:18Z","source":"gt","type":"session_start","actor":"mayor","payload":{"actor_pid":"mayor-533835","cwd":"/home/justin/gt","role":"mayor","session_id":"mayor-533835"},"visibility":"feed"}
+{"ts":"2026-01-03T00:54:54Z","source":"gt","type":"session_start","actor":"mayor","payload":{"actor_pid":"mayor-535023","cwd":"/home/justin/gt","role":"mayor","session_id":"mayor-535023"},"visibility":"feed"}
+{"ts":"2026-01-03T00:55:00Z","source":"gt","type":"session_start","actor":"mayor","payload":{"actor_pid":"mayor-535308","cwd":"/home/justin/gt","role":"mayor","session_id":"mayor-535308"},"visibility":"feed"}
+{"ts":"2026-01-03T00:58:14Z","source":"gt","type":"session_start","actor":"mayor","payload":{"actor_pid":"mayor-538326","cwd":"/home/justin/gt","role":"mayor","session_id":"mayor-538326"},"visibility":"feed"}
+{"ts":"2026-01-03T00:58:15Z","source":"gt","type":"session_start","actor":"deacon","payload":{"actor_pid":"deacon-538379","cwd":"/home/justin/gt/deacon","role":"deacon","session_id":"deacon-538379","topic":"patrol"},"visibility":"feed"}
+{"ts":"2026-01-03T00:58:19Z","source":"gt","type":"nudge","actor":"deacon","payload":{"reason":"[from deacon] session-started","rig":"","target":"deacon"},"visibility":"feed"}
+{"ts":"2026-01-03T00:58:44Z","source":"gt","type":"session_start","actor":"mayor","payload":{"actor_pid":"mayor-539894","cwd":"/home/justin/gt","role":"mayor","session_id":"mayor-539894"},"visibility":"feed"}
+{"ts":"2026-01-03T01:18:03Z","source":"gt","type":"spawn","actor":"gt","payload":{"polecat":"furiosa","rig":"worklog"},"visibility":"feed"}
+{"ts":"2026-01-03T01:18:12Z","source":"gt","type":"sling","actor":"mayor","payload":{"bead":"wl-y8v","target":"worklog/polecats/furiosa"},"visibility":"feed"}
+{"ts":"2026-01-03T01:20:47Z","source":"gt","type":"session_start","actor":"/witness","payload":{"actor_pid":"/witness-573584","cwd":"/home/justin/gt/worklog/witness","role":"/witness","session_id":"/witness-573584","topic":"patrol"},"visibility":"feed"}
+{"ts":"2026-01-03T01:21:31Z","source":"gt","type":"hook","actor":"mayor","payload":{"bead":"wl-y8v"},"visibility":"feed"}
+{"ts":"2026-01-03T01:37:31Z","source":"gt","type":"hook","actor":"mayor","payload":{"bead":"wl-kw8"},"visibility":"feed"}
+{"ts":"2026-01-03T01:38:08Z","source":"gt","type":"hook","actor":"mayor","payload":{"bead":"wl-8ki"},"visibility":"feed"}
+{"ts":"2026-01-03T13:27:13Z","source":"gt","type":"session_start","actor":"mayor","payload":{"actor_pid":"mayor-10620","cwd":"/home/justin/gt","role":"mayor","session_id":"mayor-10620"},"visibility":"feed"}
+{"ts":"2026-01-03T13:52:29Z","source":"gt","type":"spawn","actor":"gt","payload":{"polecat":"slit","rig":"worklog"},"visibility":"feed"}
+{"ts":"2026-01-03T13:52:34Z","source":"gt","type":"session_start","actor":"/witness","payload":{"actor_pid":"/witness-45719","cwd":"/home/justin/gt/worklog/witness","role":"/witness","session_id":"/witness-45719","topic":"patrol"},"visibility":"feed"}
+{"ts":"2026-01-03T13:52:36Z","source":"gt","type":"sling","actor":"mayor","payload":{"bead":"gt-cg2","target":"worklog/polecats/slit"},"visibility":"feed"}
+{"ts":"2026-01-03T13:54:17Z","source":"gt","type":"hook","actor":"mayor","payload":{"bead":"wl-wcv"},"visibility":"feed"}
+{"ts":"2026-01-03T13:54:48Z","source":"gt","type":"sling","actor":"mayor","payload":{"bead":"wl-wcv","target":"worklog/polecats/slit"},"visibility":"feed"}
+{"ts":"2026-01-03T14:04:59Z","source":"gt","type":"spawn","actor":"gt","payload":{"polecat":"rictus","rig":"worklog"},"visibility":"feed"}
+{"ts":"2026-01-03T14:05:00Z","source":"gt","type":"sling","actor":"mayor","payload":{"bead":"wl-oa8","target":"worklog/polecats/rictus"},"visibility":"feed"}
+{"ts":"2026-01-03T14:07:57Z","source":"gt","type":"nudge","actor":"/witness","payload":{"reason":"[from /witness] Please create the PR for polecat/slit-mjyd3s75 branch now","rig":"worklog","target":"worklog/slit"},"visibility":"feed"}
+{"ts":"2026-01-03T14:09:00Z","source":"gt","type":"spawn","actor":"gt","payload":{"polecat":"dementus","rig":"worklog"},"visibility":"feed"}
+{"ts":"2026-01-03T14:09:01Z","source":"gt","type":"sling","actor":"mayor","payload":{"bead":"wl-csa","target":"worklog/polecats/dementus"},"visibility":"feed"}
+{"ts":"2026-01-03T14:09:19Z","source":"gt","type":"spawn","actor":"gt","payload":{"polecat":"capable","rig":"worklog"},"visibility":"feed"}
+{"ts":"2026-01-03T14:09:21Z","source":"gt","type":"sling","actor":"mayor","payload":{"bead":"wl-dt5","target":"worklog/polecats/capable"},"visibility":"feed"}
+{"ts":"2026-01-03T14:09:50Z","source":"gt","type":"spawn","actor":"gt","payload":{"polecat":"dag","rig":"worklog"},"visibility":"feed"}
+{"ts":"2026-01-03T14:09:51Z","source":"gt","type":"sling","actor":"mayor","payload":{"bead":"wl-4s2","target":"worklog/polecats/dag"},"visibility":"feed"}
+{"ts":"2026-01-03T14:10:59Z","source":"gt","type":"nudge","actor":"/witness","payload":{"reason":"[from /witness] Please merge PR #22 now: gh pr merge 22 --squash","rig":"worklog","target":"worklog/slit"},"visibility":"feed"}
+{"ts":"2026-01-03T20:12:52Z","source":"gt","type":"session_start","actor":"mayor","payload":{"actor_pid":"mayor-86456","cwd":"/home/justin/gt","role":"mayor","session_id":"mayor-86456"},"visibility":"feed"}
+{"ts":"2026-01-03T20:35:17Z","source":"gt","type":"sling","actor":"mayor","payload":{"bead":"gt-l6g","target":"worklog/polecats/dag"},"visibility":"feed"}
+{"ts":"2026-01-03T20:35:19Z","source":"gt","type":"sling","actor":"mayor","payload":{"bead":"gt-4dy","target":"worklog/polecats/dementus"},"visibility":"feed"}
+{"ts":"2026-01-03T20:35:20Z","source":"gt","type":"sling","actor":"mayor","payload":{"bead":"gt-rzu","target":"worklog/polecats/slit"},"visibility":"feed"}
+{"ts":"2026-01-03T20:35:31Z","source":"gt","type":"sling","actor":"mayor","payload":{"bead":"wl-oa8","target":"worklog/polecats/capable"},"visibility":"feed"}
+{"ts":"2026-01-03T20:36:20Z","source":"gt","type":"hook","actor":"mayor","payload":{"bead":"wl-oa8"},"visibility":"feed"}
+{"ts":"2026-01-03T20:36:52Z","source":"gt","type":"hook","actor":"mayor","payload":{"bead":"wl-abg"},"visibility":"feed"}
+{"ts":"2026-01-03T20:36:53Z","source":"gt","type":"hook","actor":"mayor","payload":{"bead":"wl-0mn"},"visibility":"feed"}
+{"ts":"2026-01-03T20:36:55Z","source":"gt","type":"hook","actor":"mayor","payload":{"bead":"wl-oco"},"visibility":"feed"}
+{"ts":"2026-01-03T21:32:47Z","source":"gt","type":"session_start","actor":"worklog/polecats/slit","payload":{"actor_pid":"worklog/polecats/slit-54915","cwd":"/home/justin/gt/worklog/polecats/slit","role":"worklog/polecats/slit","session_id":"worklog/polecats/slit-54915"},"visibility":"feed"}
+{"ts":"2026-01-03T21:43:02Z","source":"gt","type":"session_start","actor":"worklog/polecats/slit","payload":{"actor_pid":"worklog/polecats/slit-81223","cwd":"/home/justin/gt/worklog/polecats/slit","role":"worklog/polecats/slit","session_id":"worklog/polecats/slit-81223"},"visibility":"feed"}
+{"ts":"2026-01-03T21:43:54Z","source":"gt","type":"session_start","actor":"worklog/polecats/slit","payload":{"actor_pid":"worklog/polecats/slit-83132","cwd":"/home/justin/gt/worklog/polecats/slit","role":"worklog/polecats/slit","session_id":"worklog/polecats/slit-83132"},"visibility":"feed"}
+{"ts":"2026-01-03T21:55:25Z","source":"gt","type":"session_start","actor":"worklog/polecats/furiosa","payload":{"actor_pid":"worklog/polecats/furiosa-14807","cwd":"/home/justin/gt/worklog/polecats/furiosa","role":"worklog/polecats/furiosa","session_id":"worklog/polecats/furiosa-14807"},"visibility":"feed"}
+{"ts":"2026-01-03T22:45:41Z","source":"gt","type":"sling","actor":"mayor","payload":{"bead":"gt-cg2","target":"worklog/polecats/furiosa"},"visibility":"feed"}
+{"ts":"2026-01-03T22:45:44Z","source":"gt","type":"sling","actor":"mayor","payload":{"bead":"gt-j4x","target":"worklog/polecats/nux"},"visibility":"feed"}
+{"ts":"2026-01-03T22:45:47Z","source":"gt","type":"sling","actor":"mayor","payload":{"bead":"gt-ada","target":"worklog/polecats/capable"},"visibility":"feed"}
+{"ts":"2026-01-03T22:45:50Z","source":"gt","type":"sling","actor":"mayor","payload":{"bead":"gt-l6g","target":"worklog/polecats/dag"},"visibility":"feed"}
+{"ts":"2026-01-03T22:47:51Z","source":"gt","type":"sling","actor":"mayor","payload":{"bead":"gt-j4x","target":"worklog/polecats/nux"},"visibility":"feed"}
+{"ts":"2026-01-03T22:47:53Z","source":"gt","type":"sling","actor":"mayor","payload":{"bead":"gt-ada","target":"worklog/polecats/capable"},"visibility":"feed"}
+{"ts":"2026-01-03T22:47:54Z","source":"gt","type":"sling","actor":"mayor","payload":{"bead":"gt-l6g","target":"worklog/polecats/dag"},"visibility":"feed"}
+{"ts":"2026-01-03T22:48:30Z","source":"gt","type":"nudge","actor":"mayor","payload":{"reason":"[from mayor] gt hook gt-j4x \u0026\u0026 gt prime","rig":"worklog","target":"worklog/nux"},"visibility":"feed"}
+{"ts":"2026-01-03T22:48:33Z","source":"gt","type":"nudge","actor":"mayor","payload":{"reason":"[from mayor] gt hook gt-ada \u0026\u0026 gt prime","rig":"worklog","target":"worklog/capable"},"visibility":"feed"}
+{"ts":"2026-01-03T22:48:35Z","source":"gt","type":"nudge","actor":"mayor","payload":{"reason":"[from mayor] gt hook gt-l6g \u0026\u0026 gt prime","rig":"worklog","target":"worklog/dag"},"visibility":"feed"}
+{"ts":"2026-01-03T22:48:36Z","source":"gt","type":"hook","actor":"mayor","payload":{"bead":"gt-j4x"},"visibility":"feed"}
+{"ts":"2026-01-03T22:48:37Z","source":"gt","type":"session_start","actor":"mayor","payload":{"actor_pid":"mayor-45220","cwd":"/home/justin/gt","role":"mayor","session_id":"mayor-45220"},"visibility":"feed"}
+{"ts":"2026-01-04T02:22:40Z","source":"gt","type":"session_start","actor":"mayor","payload":{"actor_pid":"mayor-84848","cwd":"/home/justin/gt","role":"mayor","session_id":"mayor-84848"},"visibility":"feed"}
+{"ts":"2026-01-04T02:31:57Z","source":"gt","type":"session_start","actor":"/witness","payload":{"actor_pid":"/witness-6548","cwd":"/home/justin/gt/tabgen/witness","role":"/witness","session_id":"/witness-6548","topic":"patrol"},"visibility":"feed"}
+{"ts":"2026-01-04T02:31:58Z","source":"gt","type":"sling","actor":"mayor","payload":{"bead":"tg-e3k","target":"tabgen/polecats/furiosa"},"visibility":"feed"}
+{"ts":"2026-01-04T02:32:03Z","source":"gt","type":"session_start","actor":"tabgen/refinery","payload":{"actor_pid":"tabgen/refinery-7775","cwd":"/home/justin/gt/tabgen/refinery/rig","role":"tabgen/refinery","session_id":"tabgen/refinery-7775","topic":"patrol"},"visibility":"feed"}
+{"ts":"2026-01-04T02:32:04Z","source":"gt","type":"sling","actor":"mayor","payload":{"bead":"tg-dzh","target":"tabgen/polecats/nux"},"visibility":"feed"}
+{"ts":"2026-01-04T02:32:07Z","source":"gt","type":"sling","actor":"mayor","payload":{"bead":"tg-8sm","target":"tabgen/polecats/slit"},"visibility":"feed"}
+{"ts":"2026-01-04T02:32:59Z","source":"gt","type":"sling","actor":"mayor","payload":{"bead":"tg-yf0","target":"tabgen/polecats/rictus"},"visibility":"feed"}
+{"ts":"2026-01-04T02:33:03Z","source":"gt","type":"sling","actor":"mayor","payload":{"bead":"tg-ysy","target":"tabgen/polecats/dementus"},"visibility":"feed"}
+{"ts":"2026-01-04T02:33:08Z","source":"gt","type":"sling","actor":"mayor","payload":{"bead":"tg-ma8","target":"tabgen/polecats/capable"},"visibility":"feed"}
+{"ts":"2026-01-04T02:33:13Z","source":"gt","type":"sling","actor":"mayor","payload":{"bead":"tg-8ec","target":"tabgen/polecats/toast"},"visibility":"feed"}
+{"ts":"2026-01-04T02:33:17Z","source":"gt","type":"sling","actor":"mayor","payload":{"bead":"tg-z9j","target":"tabgen/polecats/dag"},"visibility":"feed"}
+{"ts":"2026-01-04T02:33:23Z","source":"gt","type":"sling","actor":"mayor","payload":{"bead":"tg-dci","target":"tabgen/polecats/cheedo"},"visibility":"feed"}
+{"ts":"2026-01-04T02:33:38Z","source":"gt","type":"sling","actor":"mayor","payload":{"bead":"tg-7zq","target":"tabgen/polecats/valkyrie"},"visibility":"feed"}
+{"ts":"2026-01-04T02:33:43Z","source":"gt","type":"sling","actor":"mayor","payload":{"bead":"tg-njl","target":"tabgen/polecats/keeper"},"visibility":"feed"}
+{"ts":"2026-01-04T02:33:50Z","source":"gt","type":"sling","actor":"mayor","payload":{"bead":"tg-2yv","target":"tabgen/polecats/morsov"},"visibility":"feed"}
+{"ts":"2026-01-04T02:33:55Z","source":"gt","type":"sling","actor":"mayor","payload":{"bead":"tg-019","target":"tabgen/polecats/ace"},"visibility":"feed"}
+{"ts":"2026-01-04T02:34:01Z","source":"gt","type":"sling","actor":"mayor","payload":{"bead":"tg-f4p","target":"tabgen/polecats/warboy"},"visibility":"feed"}
+{"ts":"2026-01-04T02:34:09Z","source":"gt","type":"sling","actor":"mayor","payload":{"bead":"tg-92a","target":"tabgen/polecats/imperator"},"visibility":"feed"}
+{"ts":"2026-01-04T02:34:23Z","source":"gt","type":"sling","actor":"mayor","payload":{"bead":"tg-vlq","target":"tabgen/polecats/organic"},"visibility":"feed"}
+{"ts":"2026-01-04T02:34:28Z","source":"gt","type":"sling","actor":"mayor","payload":{"bead":"tg-tkt","target":"tabgen/polecats/coma"},"visibility":"feed"}
+{"ts":"2026-01-04T03:05:21Z","source":"gt","type":"session_start","actor":"mayor","payload":{"actor_pid":"mayor-4502","cwd":"/home/justin/gt","role":"mayor","session_id":"mayor-4502"},"visibility":"feed"}
+{"ts":"2026-01-04T03:11:23Z","source":"gt","type":"session_start","actor":"mayor","payload":{"actor_pid":"mayor-13959","cwd":"/home/justin/gt","role":"mayor","session_id":"mayor-13959"},"visibility":"feed"}
+{"ts":"2026-01-04T03:19:59Z","source":"gt","type":"session_start","actor":"tabgen/polecats/splendid","payload":{"actor_pid":"tabgen/polecats/splendid-25683","cwd":"/home/justin/gt/tabgen/polecats/splendid","role":"tabgen/polecats/splendid","session_id":"tabgen/polecats/splendid-25683"},"visibility":"feed"}
+{"ts":"2026-01-04T03:20:10Z","source":"gt","type":"spawn","actor":"gt","payload":{"polecat":"splendid","rig":"tabgen"},"visibility":"feed"}
+{"ts":"2026-01-04T03:20:12Z","source":"gt","type":"session_start","actor":"/witness","payload":{"actor_pid":"/witness-26773","cwd":"/home/justin/gt/tabgen/witness","role":"/witness","session_id":"/witness-26773","topic":"patrol"},"visibility":"feed"}
+{"ts":"2026-01-04T03:20:15Z","source":"gt","type":"sling","actor":"mayor","payload":{"bead":"tg-e3k","target":"tabgen/polecats/splendid"},"visibility":"feed"}
+{"ts":"2026-01-04T03:20:17Z","source":"gt","type":"session_start","actor":"tabgen/refinery","payload":{"actor_pid":"tabgen/refinery-27709","cwd":"/home/justin/gt/tabgen/refinery/rig","role":"tabgen/refinery","session_id":"tabgen/refinery-27709","topic":"patrol"},"visibility":"feed"}
+{"ts":"2026-01-04T03:20:24Z","source":"gt","type":"session_start","actor":"/witness","payload":{"actor_pid":"/witness-29839","cwd":"/home/justin/gt/tabgen/witness","role":"/witness","session_id":"/witness-29839","topic":"patrol"},"visibility":"feed"}
+{"ts":"2026-01-04T03:20:25Z","source":"gt","type":"session_start","actor":"tabgen/polecats/angharad","payload":{"actor_pid":"tabgen/polecats/angharad-30111","cwd":"/home/justin/gt/tabgen/polecats/angharad","role":"tabgen/polecats/angharad","session_id":"tabgen/polecats/angharad-30111"},"visibility":"feed"}
+{"ts":"2026-01-04T03:20:34Z","source":"gt","type":"spawn","actor":"gt","payload":{"polecat":"angharad","rig":"tabgen"},"visibility":"feed"}
+{"ts":"2026-01-04T03:20:35Z","source":"gt","type":"sling","actor":"mayor","payload":{"bead":"tg-dzh","target":"tabgen/polecats/angharad"},"visibility":"feed"}
+{"ts":"2026-01-04T03:20:45Z","source":"gt","type":"session_start","actor":"tabgen/polecats/max","payload":{"actor_pid":"tabgen/polecats/max-33993","cwd":"/home/justin/gt/tabgen/polecats/max","role":"tabgen/polecats/max","session_id":"tabgen/polecats/max-33993"},"visibility":"feed"}
+{"ts":"2026-01-04T03:20:55Z","source":"gt","type":"spawn","actor":"gt","payload":{"polecat":"max","rig":"tabgen"},"visibility":"feed"}
+{"ts":"2026-01-04T03:20:56Z","source":"gt","type":"sling","actor":"mayor","payload":{"bead":"tg-8sm","target":"tabgen/polecats/max"},"visibility":"feed"}
+{"ts":"2026-01-04T03:34:03Z","source":"gt","type":"session_start","actor":"tabgen/polecats/immortan","payload":{"actor_pid":"tabgen/polecats/immortan-60205","cwd":"/home/justin/gt/tabgen/polecats/immortan","role":"tabgen/polecats/immortan","session_id":"tabgen/polecats/immortan-60205"},"visibility":"feed"}
+{"ts":"2026-01-04T03:34:14Z","source":"gt","type":"spawn","actor":"gt","payload":{"polecat":"immortan","rig":"tabgen"},"visibility":"feed"}
+{"ts":"2026-01-04T03:34:15Z","source":"gt","type":"sling","actor":"mayor","payload":{"bead":"tg-yf0","target":"tabgen/polecats/immortan"},"visibility":"feed"}
+{"ts":"2026-01-04T03:34:22Z","source":"gt","type":"session_start","actor":"tabgen/polecats/bullet","payload":{"actor_pid":"tabgen/polecats/bullet-62742","cwd":"/home/justin/gt/tabgen/polecats/bullet","role":"tabgen/polecats/bullet","session_id":"tabgen/polecats/bullet-62742"},"visibility":"feed"}
+{"ts":"2026-01-04T03:34:33Z","source":"gt","type":"spawn","actor":"gt","payload":{"polecat":"bullet","rig":"tabgen"},"visibility":"feed"}
+{"ts":"2026-01-04T03:34:34Z","source":"gt","type":"sling","actor":"mayor","payload":{"bead":"tg-ysy","target":"tabgen/polecats/bullet"},"visibility":"feed"}
+{"ts":"2026-01-04T03:34:35Z","source":"gt","type":"session_start","actor":"tabgen/polecats/immortan","payload":{"actor_pid":"tabgen/polecats/immortan-65211","cwd":"/home/justin/gt/tabgen/polecats/immortan","role":"tabgen/polecats/immortan","session_id":"tabgen/polecats/immortan-65211"},"visibility":"feed"}
+{"ts":"2026-01-04T03:34:43Z","source":"gt","type":"session_start","actor":"tabgen/polecats/toecutter","payload":{"actor_pid":"tabgen/polecats/toecutter-67310","cwd":"/home/justin/gt/tabgen/polecats/toecutter","role":"tabgen/polecats/toecutter","session_id":"tabgen/polecats/toecutter-67310"},"visibility":"feed"}
+{"ts":"2026-01-04T03:34:54Z","source":"gt","type":"spawn","actor":"gt","payload":{"polecat":"toecutter","rig":"tabgen"},"visibility":"feed"}
+{"ts":"2026-01-04T03:34:55Z","source":"gt","type":"sling","actor":"mayor","payload":{"bead":"tg-ma8","target":"tabgen/polecats/toecutter"},"visibility":"feed"}
+{"ts":"2026-01-04T03:40:49Z","source":"gt","type":"session_start","actor":"tabgen/polecats/goose","payload":{"actor_pid":"tabgen/polecats/goose-84039","cwd":"/home/justin/gt/tabgen/polecats/goose","role":"tabgen/polecats/goose","session_id":"tabgen/polecats/goose-84039"},"visibility":"feed"}
+{"ts":"2026-01-04T03:41:00Z","source":"gt","type":"spawn","actor":"gt","payload":{"polecat":"goose","rig":"tabgen"},"visibility":"feed"}
+{"ts":"2026-01-04T03:41:01Z","source":"gt","type":"sling","actor":"mayor","payload":{"bead":"tg-8ec","target":"tabgen/polecats/goose"},"visibility":"feed"}
+{"ts":"2026-01-04T03:41:14Z","source":"gt","type":"session_start","actor":"tabgen/polecats/nightrider","payload":{"actor_pid":"tabgen/polecats/nightrider-88140","cwd":"/home/justin/gt/tabgen/polecats/nightrider","role":"tabgen/polecats/nightrider","session_id":"tabgen/polecats/nightrider-88140"},"visibility":"feed"}
+{"ts":"2026-01-04T03:41:21Z","source":"gt","type":"session_start","actor":"tabgen/polecats/goose","payload":{"actor_pid":"tabgen/polecats/goose-89558","cwd":"/home/justin/gt/tabgen/polecats/goose","role":"tabgen/polecats/goose","session_id":"tabgen/polecats/goose-89558"},"visibility":"feed"}
+{"ts":"2026-01-04T03:41:22Z","source":"gt","type":"spawn","actor":"gt","payload":{"polecat":"nightrider","rig":"tabgen"},"visibility":"feed"}
+{"ts":"2026-01-04T03:41:23Z","source":"gt","type":"sling","actor":"mayor","payload":{"bead":"tg-z9j","target":"tabgen/polecats/nightrider"},"visibility":"feed"}
+{"ts":"2026-01-04T03:45:25Z","source":"gt","type":"session_start","actor":"tabgen/polecats/glory","payload":{"actor_pid":"tabgen/polecats/glory-101864","cwd":"/home/justin/gt/tabgen/polecats/glory","role":"tabgen/polecats/glory","session_id":"tabgen/polecats/glory-101864"},"visibility":"feed"}
+{"ts":"2026-01-04T03:45:36Z","source":"gt","type":"spawn","actor":"gt","payload":{"polecat":"glory","rig":"tabgen"},"visibility":"feed"}
+{"ts":"2026-01-04T03:45:37Z","source":"gt","type":"sling","actor":"mayor","payload":{"bead":"tg-dci","target":"tabgen/polecats/glory"},"visibility":"feed"}
+{"ts":"2026-01-04T03:45:58Z","source":"gt","type":"session_start","actor":"tabgen/polecats/glory","payload":{"actor_pid":"tabgen/polecats/glory-105428","cwd":"/home/justin/gt/tabgen/polecats/glory","role":"tabgen/polecats/glory","session_id":"tabgen/polecats/glory-105428"},"visibility":"feed"}
+{"ts":"2026-01-04T03:50:19Z","source":"gt","type":"session_start","actor":"tabgen/polecats/scrotus","payload":{"actor_pid":"tabgen/polecats/scrotus-115262","cwd":"/home/justin/gt/tabgen/polecats/scrotus","role":"tabgen/polecats/scrotus","session_id":"tabgen/polecats/scrotus-115262"},"visibility":"feed"}
+{"ts":"2026-01-04T03:50:30Z","source":"gt","type":"spawn","actor":"gt","payload":{"polecat":"scrotus","rig":"tabgen"},"visibility":"feed"}
+{"ts":"2026-01-04T03:50:31Z","source":"gt","type":"sling","actor":"mayor","payload":{"bead":"tg-7zq","target":"tabgen/polecats/scrotus"},"visibility":"feed"}
+{"ts":"2026-01-04T03:50:44Z","source":"gt","type":"session_start","actor":"tabgen/polecats/chumbucket","payload":{"actor_pid":"tabgen/polecats/chumbucket-119887","cwd":"/home/justin/gt/tabgen/polecats/chumbucket","role":"tabgen/polecats/chumbucket","session_id":"tabgen/polecats/chumbucket-119887"},"visibility":"feed"}
+{"ts":"2026-01-04T03:50:50Z","source":"gt","type":"session_start","actor":"tabgen/polecats/scrotus","payload":{"actor_pid":"tabgen/polecats/scrotus-121218","cwd":"/home/justin/gt/tabgen/polecats/scrotus","role":"tabgen/polecats/scrotus","session_id":"tabgen/polecats/scrotus-121218"},"visibility":"feed"}
+{"ts":"2026-01-04T03:50:53Z","source":"gt","type":"spawn","actor":"gt","payload":{"polecat":"chumbucket","rig":"tabgen"},"visibility":"feed"}
+{"ts":"2026-01-04T03:50:54Z","source":"gt","type":"sling","actor":"mayor","payload":{"bead":"tg-019","target":"tabgen/polecats/chumbucket"},"visibility":"feed"}
+{"ts":"2026-01-04T13:18:30Z","source":"gt","type":"session_start","actor":"tabgen/polecats/corpus","payload":{"actor_pid":"tabgen/polecats/corpus-683835","cwd":"/home/justin/gt/tabgen/polecats/corpus","role":"tabgen/polecats/corpus","session_id":"tabgen/polecats/corpus-683835"},"visibility":"feed"}
+{"ts":"2026-01-04T13:18:41Z","source":"gt","type":"spawn","actor":"gt","payload":{"polecat":"corpus","rig":"tabgen"},"visibility":"feed"}
+{"ts":"2026-01-04T13:18:42Z","source":"gt","type":"sling","actor":"mayor","payload":{"bead":"tg-knu","target":"tabgen/polecats/corpus"},"visibility":"feed"}
+{"ts":"2026-01-04T13:19:05Z","source":"gt","type":"session_start","actor":"tabgen/polecats/dinki","payload":{"actor_pid":"tabgen/polecats/dinki-689395","cwd":"/home/justin/gt/tabgen/polecats/dinki","role":"tabgen/polecats/dinki","session_id":"tabgen/polecats/dinki-689395"},"visibility":"feed"}
+{"ts":"2026-01-04T13:19:15Z","source":"gt","type":"spawn","actor":"gt","payload":{"polecat":"dinki","rig":"tabgen"},"visibility":"feed"}
+{"ts":"2026-01-04T13:19:16Z","source":"gt","type":"sling","actor":"mayor","payload":{"bead":"tg-an7","target":"tabgen/polecats/dinki"},"visibility":"feed"}
+{"ts":"2026-01-04T13:19:28Z","source":"gt","type":"session_start","actor":"tabgen/polecats/prime","payload":{"actor_pid":"tabgen/polecats/prime-692990","cwd":"/home/justin/gt/tabgen/polecats/prime","role":"tabgen/polecats/prime","session_id":"tabgen/polecats/prime-692990"},"visibility":"feed"}
+{"ts":"2026-01-04T13:19:37Z","source":"gt","type":"spawn","actor":"gt","payload":{"polecat":"prime","rig":"tabgen"},"visibility":"feed"}
+{"ts":"2026-01-04T13:19:38Z","source":"gt","type":"sling","actor":"mayor","payload":{"bead":"tg-rwo","target":"tabgen/polecats/prime"},"visibility":"feed"}
+{"ts":"2026-01-04T13:19:52Z","source":"gt","type":"session_start","actor":"tabgen/polecats/vuvalini","payload":{"actor_pid":"tabgen/polecats/vuvalini-698641","cwd":"/home/justin/gt/tabgen/polecats/vuvalini","role":"tabgen/polecats/vuvalini","session_id":"tabgen/polecats/vuvalini-698641"},"visibility":"feed"}
+{"ts":"2026-01-04T13:20:01Z","source":"gt","type":"spawn","actor":"gt","payload":{"polecat":"vuvalini","rig":"tabgen"},"visibility":"feed"}
+{"ts":"2026-01-04T13:20:02Z","source":"gt","type":"sling","actor":"mayor","payload":{"bead":"tg-v5s","target":"tabgen/polecats/vuvalini"},"visibility":"feed"}
+{"ts":"2026-01-04T13:20:28Z","source":"gt","type":"session_start","actor":"tabgen/polecats/rockryder","payload":{"actor_pid":"tabgen/polecats/rockryder-704811","cwd":"/home/justin/gt/tabgen/polecats/rockryder","role":"tabgen/polecats/rockryder","session_id":"tabgen/polecats/rockryder-704811"},"visibility":"feed"}
+{"ts":"2026-01-04T13:20:37Z","source":"gt","type":"spawn","actor":"gt","payload":{"polecat":"rockryder","rig":"tabgen"},"visibility":"feed"}
+{"ts":"2026-01-04T13:20:38Z","source":"gt","type":"sling","actor":"mayor","payload":{"bead":"tg-njl","target":"tabgen/polecats/rockryder"},"visibility":"feed"}
+{"ts":"2026-01-04T13:20:54Z","source":"gt","type":"session_start","actor":"tabgen/polecats/wretched","payload":{"actor_pid":"tabgen/polecats/wretched-709537","cwd":"/home/justin/gt/tabgen/polecats/wretched","role":"tabgen/polecats/wretched","session_id":"tabgen/polecats/wretched-709537"},"visibility":"feed"}
+{"ts":"2026-01-04T13:21:03Z","source":"gt","type":"spawn","actor":"gt","payload":{"polecat":"wretched","rig":"tabgen"},"visibility":"feed"}
+{"ts":"2026-01-04T13:21:05Z","source":"gt","type":"sling","actor":"mayor","payload":{"bead":"tg-2yv","target":"tabgen/polecats/wretched"},"visibility":"feed"}
+{"ts":"2026-01-04T13:27:17Z","source":"gt","type":"done","actor":"tabgen/rockryder","payload":{"bead":"rockryder-mjzremrs","branch":"polecat/rockryder-mjzremrs"},"visibility":"feed"}
+{"ts":"2026-01-04T13:29:23Z","source":"gt","type":"done","actor":"tabgen/prime","payload":{"bead":"tg-rwo","branch":"polecat/prime-mjzrdcrn"},"visibility":"feed"}
+{"ts":"2026-01-04T13:30:34Z","source":"gt","type":"mail","actor":"tabgen/dinki","payload":{"subject":"Test: tg-an7 fix verification","to":"tabgen/witness"},"visibility":"feed"}
+{"ts":"2026-01-04T13:30:41Z","source":"gt","type":"mail","actor":"tabgen/dinki","payload":{"subject":"Test: tg-an7 permanent message test","to":"tabgen/witness"},"visibility":"feed"}
+{"ts":"2026-01-04T13:31:49Z","source":"gt","type":"mail","actor":"tabgen/dinki","payload":{"subject":"COMPLETED: tg-an7 fixed","to":"tabgen/witness"},"visibility":"feed"}
+{"ts":"2026-01-04T13:33:07Z","source":"gt","type":"session_start","actor":"tabgen/polecats/dinki","payload":{"actor_pid":"tabgen/polecats/dinki-766171","cwd":"/home/justin/gt/tabgen/polecats/dinki","role":"tabgen/polecats/dinki","session_id":"tabgen/polecats/dinki-766171"},"visibility":"feed"}
+{"ts":"2026-01-04T13:34:01Z","source":"gt","type":"mail","actor":"tabgen/vuvalini","payload":{"subject":"✅ COMPLETED: tg-v5s merge-request type fix","to":"tabgen/witness"},"visibility":"feed"}
+{"ts":"2026-01-04T13:34:03Z","source":"gt","type":"session_start","actor":"tabgen/polecats/dinki","payload":{"actor_pid":"tabgen/polecats/dinki-768438","cwd":"/home/justin/gt/tabgen/polecats/dinki","role":"tabgen/polecats/dinki","session_id":"tabgen/polecats/dinki-768438"},"visibility":"feed"}
+{"ts":"2026-01-04T13:34:45Z","source":"gt","type":"mail","actor":"tabgen/dinki","payload":{"subject":"✅ COMPLETE: tg-an7","to":"tabgen/witness"},"visibility":"feed"}
+{"ts":"2026-01-04T14:46:37Z","source":"gt","type":"spawn","actor":"gt","payload":{"polecat":"buzzard","rig":"tabgen"},"visibility":"feed"}
+{"ts":"2026-01-04T14:50:14Z","source":"gt","type":"session_start","actor":"tabgen/polecats/buzzard","payload":{"actor_pid":"tabgen/polecats/buzzard-912618","cwd":"/home/justin/gt/tabgen/polecats/buzzard","role":"tabgen/polecats/buzzard","session_id":"tabgen/polecats/buzzard-912618"},"visibility":"feed"}
+{"ts":"2026-01-04T14:50:15Z","source":"gt","type":"sling","actor":"mayor","payload":{"bead":"gt-2wj","target":"tabgen/polecats/buzzard"},"visibility":"feed"}
+{"ts":"2026-01-04T14:55:46Z","source":"gt","type":"session_start","actor":"mayor","payload":{"actor_pid":"mayor-945639","cwd":"/home/justin/gt","role":"mayor","session_id":"mayor-945639"},"visibility":"feed"}
+{"ts":"2026-01-04T15:53:00Z","source":"gt","type":"session_start","actor":"tabgen/polecats/gastown","payload":{"actor_pid":"tabgen/polecats/gastown-1141145","cwd":"/home/justin/gt/tabgen/polecats/gastown","role":"tabgen/polecats/gastown","session_id":"tabgen/polecats/gastown-1141145"},"visibility":"feed"}
+{"ts":"2026-01-04T15:53:06Z","source":"gt","type":"spawn","actor":"gt","payload":{"polecat":"gastown","rig":"tabgen"},"visibility":"feed"}
+{"ts":"2026-01-04T15:53:13Z","source":"gt","type":"sling","actor":"mayor","payload":{"bead":"gt-l6g","target":"tabgen/polecats/gastown"},"visibility":"feed"}
+{"ts":"2026-01-04T15:53:49Z","source":"gt","type":"session_start","actor":"tabgen/polecats/bullet-farmer","payload":{"actor_pid":"tabgen/polecats/bullet-farmer-1150759","cwd":"/home/justin/gt/tabgen/polecats/bullet-farmer","role":"tabgen/polecats/bullet-farmer","session_id":"tabgen/polecats/bullet-farmer-1150759"},"visibility":"feed"}
+{"ts":"2026-01-04T15:53:57Z","source":"gt","type":"spawn","actor":"gt","payload":{"polecat":"bullet-farmer","rig":"tabgen"},"visibility":"feed"}
+{"ts":"2026-01-04T15:54:04Z","source":"gt","type":"sling","actor":"mayor","payload":{"bead":"gt-hup","target":"tabgen/polecats/bullet-farmer"},"visibility":"feed"}
+{"ts":"2026-01-04T16:00:57Z","source":"gt","type":"done","actor":"tabgen/gastown","payload":{"bead":"gastown-mjzwupn5","branch":"polecat/gastown-mjzwupn5"},"visibility":"feed"}
+{"ts":"2026-01-04T16:05:48Z","source":"gt","type":"done","actor":"tabgen/bullet-farmer","payload":{"bead":"gt-hup","branch":"polecat/bullet-farmer-mjzwvtdp"},"visibility":"feed"}
+{"ts":"2026-01-04T16:08:24Z","source":"gt","type":"done","actor":"tabgen/gastown","payload":{"bead":"gastown-mjzwupn5","branch":"polecat/gastown-mjzwupn5"},"visibility":"feed"}
+{"ts":"2026-01-04T16:13:56Z","source":"gt","type":"session_start","actor":"tabgen/polecats/citadel","payload":{"actor_pid":"tabgen/polecats/citadel-1282054","cwd":"/home/justin/gt/tabgen/polecats/citadel","role":"tabgen/polecats/citadel","session_id":"tabgen/polecats/citadel-1282054"},"visibility":"feed"}
+{"ts":"2026-01-04T16:14:03Z","source":"gt","type":"spawn","actor":"gt","payload":{"polecat":"citadel","rig":"tabgen"},"visibility":"feed"}
+{"ts":"2026-01-04T16:14:38Z","source":"gt","type":"mail","actor":"tabgen/citadel","payload":{"subject":"No work on hook","to":"tabgen/witness"},"visibility":"feed"}
+{"ts":"2026-01-04T16:14:40Z","source":"gt","type":"session_start","actor":"tabgen/polecats/wasteland","payload":{"actor_pid":"tabgen/polecats/wasteland-1291018","cwd":"/home/justin/gt/tabgen/polecats/wasteland","role":"tabgen/polecats/wasteland","session_id":"tabgen/polecats/wasteland-1291018"},"visibility":"feed"}
+{"ts":"2026-01-04T16:14:48Z","source":"gt","type":"spawn","actor":"gt","payload":{"polecat":"wasteland","rig":"tabgen"},"visibility":"feed"}
+{"ts":"2026-01-04T16:15:18Z","source":"gt","type":"mail","actor":"tabgen/wasteland","payload":{"subject":"ERROR: Spawned without work","to":"tabgen/witness"},"visibility":"feed"}
+{"ts":"2026-01-04T16:15:25Z","source":"gt","type":"session_start","actor":"tabgen/polecats/fury","payload":{"actor_pid":"tabgen/polecats/fury-1298326","cwd":"/home/justin/gt/tabgen/polecats/fury","role":"tabgen/polecats/fury","session_id":"tabgen/polecats/fury-1298326"},"visibility":"feed"}
+{"ts":"2026-01-04T16:15:27Z","source":"gt","type":"nudge","actor":"/witness","payload":{"reason":"[from /witness] Pick up tg-f4p (Add bounds checking on generated scripts) from bd ready list. Claim with: bd update tg-f4p --status=in_progress","rig":"tabgen","target":"tabgen/citadel"},"visibility":"feed"}
+{"ts":"2026-01-04T16:15:32Z","source":"gt","type":"spawn","actor":"gt","payload":{"polecat":"fury","rig":"tabgen"},"visibility":"feed"}
+{"ts":"2026-01-04T16:16:22Z","source":"gt","type":"spawn","actor":"gt","payload":{"polecat":"road-warrior","rig":"tabgen"},"visibility":"feed"}
+{"ts":"2026-01-04T16:16:23Z","source":"gt","type":"session_start","actor":"tabgen/polecats/road-warrior","payload":{"actor_pid":"tabgen/polecats/road-warrior-1308198","cwd":"/home/justin/gt/tabgen/polecats/road-warrior","role":"tabgen/polecats/road-warrior","session_id":"tabgen/polecats/road-warrior-1308198"},"visibility":"feed"}
+{"ts":"2026-01-04T16:16:46Z","source":"gt","type":"mail","actor":"tabgen/fury","payload":{"subject":"Hook empty on spawn","to":"tabgen/witness"},"visibility":"feed"}
+{"ts":"2026-01-04T16:16:59Z","source":"gt","type":"nudge","actor":"/witness","payload":{"reason":"[from /witness] Pick up tg-92a (Extract duplicate detection helper function) from bd ready list. Claim with: bd update tg-92a --status=in_progress","rig":"tabgen","target":"tabgen/wasteland"},"visibility":"feed"}
+{"ts":"2026-01-04T16:17:10Z","source":"gt","type":"nudge","actor":"/witness","payload":{"reason":"[from /witness] Pick up tg-vlq (Add macOS launchd support) from bd ready list. Claim with: bd update tg-vlq --status=in_progress","rig":"tabgen","target":"tabgen/fury"},"visibility":"feed"}
+{"ts":"2026-01-04T16:17:12Z","source":"gt","type":"nudge","actor":"/witness","payload":{"reason":"[from /witness] Pick up tg-tkt (Make parser configuration customizable) from bd ready list. Claim with: bd update tg-tkt --status=in_progress","rig":"tabgen","target":"tabgen/road-warrior"},"visibility":"feed"}
+{"ts":"2026-01-04T16:20:41Z","source":"gt","type":"done","actor":"tabgen/fury","payload":{"bead":"fury-mjzxnl9o","branch":"polecat/fury-mjzxnl9o"},"visibility":"feed"}
+{"ts":"2026-01-04T16:21:20Z","source":"gt","type":"done","actor":"tabgen/citadel","payload":{"bead":"citadel-mjzxlnv4","branch":"polecat/citadel-mjzxlnv4"},"visibility":"feed"}
+{"ts":"2026-01-04T16:22:17Z","source":"gt","type":"done","actor":"tabgen/wasteland","payload":{"bead":"wasteland-mjzxmnry","branch":"polecat/wasteland-mjzxmnry"},"visibility":"feed"}
+{"ts":"2026-01-04T16:23:27Z","source":"gt","type":"done","actor":"tabgen/road-warrior","payload":{"bead":"road-warrior","branch":"polecat/road-warrior-mjzxonkr"},"visibility":"feed"}
+{"ts":"2026-01-04T16:30:47Z","source":"gt","type":"mail","actor":"tabgen/citadel","payload":{"subject":"Work complete, idle","to":"tabgen/witness"},"visibility":"feed"}
+{"ts":"2026-01-04T16:31:24Z","source":"gt","type":"done","actor":"tabgen/fury","payload":{"bead":"fury-mjzxnl9o","branch":"polecat/fury-mjzxnl9o"},"visibility":"feed"}
